@@ -45,16 +45,16 @@
     <p>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#162](https://github.com/TechDufus/dotfiles/pull/162) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
-2. 🗣 Commented on [#19726](https://github.com/can1357/oh-my-pi/pull/19726#issuecomment-7045368345) in [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi)
-3. 🎉 Merged PR [#1](https://github.com/TechDufus/ompcraft/pull/1) in [TechDufus/ompcraft](https://github.com/TechDufus/ompcraft)
-4. 💪 Opened PR [#1](https://github.com/TechDufus/ompcraft/pull/1) in [TechDufus/ompcraft](https://github.com/TechDufus/ompcraft)
-5. 💪 Opened PR [#19726](https://github.com/can1357/oh-my-pi/pull/19726) in [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi)
-6. 🎉 Merged PR [#52](https://github.com/TechDufus/dash/pull/52) in [TechDufus/dash](https://github.com/TechDufus/dash)
-7. 💪 Opened PR [#52](https://github.com/TechDufus/dash/pull/52) in [TechDufus/dash](https://github.com/TechDufus/dash)
-8. 🎉 Merged PR [#51](https://github.com/TechDufus/dash/pull/51) in [TechDufus/dash](https://github.com/TechDufus/dash)
-9. 💪 Opened PR [#51](https://github.com/TechDufus/dash/pull/51) in [TechDufus/dash](https://github.com/TechDufus/dash)
-10. 🎉 Merged PR [#50](https://github.com/TechDufus/dash/pull/50) in [TechDufus/dash](https://github.com/TechDufus/dash)
+1. 🎉 Merged PR [#164](https://github.com/TechDufus/dotfiles/pull/164) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
+2. 💪 Opened PR [#164](https://github.com/TechDufus/dotfiles/pull/164) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
+3. 🎉 Merged PR [#163](https://github.com/TechDufus/dotfiles/pull/163) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
+4. 💪 Opened PR [#163](https://github.com/TechDufus/dotfiles/pull/163) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
+5. 💪 Opened PR [#162](https://github.com/TechDufus/dotfiles/pull/162) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
+6. 🗣 Commented on [#19726](https://github.com/can1357/oh-my-pi/pull/19726#issuecomment-7045368345) in [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi)
+7. 🎉 Merged PR [#1](https://github.com/TechDufus/ompcraft/pull/1) in [TechDufus/ompcraft](https://github.com/TechDufus/ompcraft)
+8. 💪 Opened PR [#1](https://github.com/TechDufus/ompcraft/pull/1) in [TechDufus/ompcraft](https://github.com/TechDufus/ompcraft)
+9. 💪 Opened PR [#19726](https://github.com/can1357/oh-my-pi/pull/19726) in [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi)
+10. 🎉 Merged PR [#52](https://github.com/TechDufus/dash/pull/52) in [TechDufus/dash](https://github.com/TechDufus/dash)
 <!--END_SECTION:activity-->
   </p>
 </details>
