@@ -45,16 +45,16 @@
     <p>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#164](https://github.com/TechDufus/dotfiles/pull/164) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
-2. 💪 Opened PR [#164](https://github.com/TechDufus/dotfiles/pull/164) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
-3. 🎉 Merged PR [#163](https://github.com/TechDufus/dotfiles/pull/163) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
-4. 💪 Opened PR [#163](https://github.com/TechDufus/dotfiles/pull/163) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
-5. 💪 Opened PR [#162](https://github.com/TechDufus/dotfiles/pull/162) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
-6. 🗣 Commented on [#19726](https://github.com/can1357/oh-my-pi/pull/19726#issuecomment-7045368345) in [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi)
-7. 🎉 Merged PR [#1](https://github.com/TechDufus/ompcraft/pull/1) in [TechDufus/ompcraft](https://github.com/TechDufus/ompcraft)
-8. 💪 Opened PR [#1](https://github.com/TechDufus/ompcraft/pull/1) in [TechDufus/ompcraft](https://github.com/TechDufus/ompcraft)
-9. 💪 Opened PR [#19726](https://github.com/can1357/oh-my-pi/pull/19726) in [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi)
-10. 🎉 Merged PR [#52](https://github.com/TechDufus/dash/pull/52) in [TechDufus/dash](https://github.com/TechDufus/dash)
+1. 🎉 Merged PR [#168](https://github.com/TechDufus/dotfiles/pull/168) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
+2. 💪 Opened PR [#168](https://github.com/TechDufus/dotfiles/pull/168) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
+3. 🗣 Commented on [#167](https://github.com/TechDufus/dotfiles/pull/167#issuecomment-7292196134) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
+4. ❌ Closed PR [#167](https://github.com/TechDufus/dotfiles/pull/167) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
+5. 💪 Opened PR [#167](https://github.com/TechDufus/dotfiles/pull/167) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
+6. 🎉 Merged PR [#166](https://github.com/TechDufus/dotfiles/pull/166) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
+7. 💪 Opened PR [#166](https://github.com/TechDufus/dotfiles/pull/166) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
+8. 🎉 Merged PR [#165](https://github.com/TechDufus/dotfiles/pull/165) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
+9. 🎉 Merged PR [#162](https://github.com/TechDufus/dotfiles/pull/162) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
+10. 💪 Opened PR [#165](https://github.com/TechDufus/dotfiles/pull/165) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
 <!--END_SECTION:activity-->
   </p>
 </details>
