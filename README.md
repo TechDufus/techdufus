@@ -45,8 +45,8 @@
     <p>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#59](https://github.com/TechDufus/dash/pull/59) in [TechDufus/dash](https://github.com/TechDufus/dash)
-2. 🎉 Merged PR [#5](https://github.com/TechDufus/omp-cloud/pull/5) in [TechDufus/omp-cloud](https://github.com/TechDufus/omp-cloud)
+1. 🎉 Merged PR [#6](https://github.com/TechDufus/omp-cloud/pull/6) in [TechDufus/omp-cloud](https://github.com/TechDufus/omp-cloud)
+2. 💪 Opened PR [#6](https://github.com/TechDufus/omp-cloud/pull/6) in [TechDufus/omp-cloud](https://github.com/TechDufus/omp-cloud)
 3. 💪 Opened PR [#5](https://github.com/TechDufus/omp-cloud/pull/5) in [TechDufus/omp-cloud](https://github.com/TechDufus/omp-cloud)
 4. 🎉 Merged PR [#4](https://github.com/TechDufus/omp-cloud/pull/4) in [TechDufus/omp-cloud](https://github.com/TechDufus/omp-cloud)
 5. 💪 Opened PR [#4](https://github.com/TechDufus/omp-cloud/pull/4) in [TechDufus/omp-cloud](https://github.com/TechDufus/omp-cloud)
