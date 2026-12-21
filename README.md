@@ -45,11 +45,11 @@
     <p>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#171](https://github.com/TechDufus/dotfiles/pull/171) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
-2. 🎉 Merged PR [#6](https://github.com/TechDufus/omp-cloud/pull/6) in [TechDufus/omp-cloud](https://github.com/TechDufus/omp-cloud)
-3. 💪 Opened PR [#6](https://github.com/TechDufus/omp-cloud/pull/6) in [TechDufus/omp-cloud](https://github.com/TechDufus/omp-cloud)
-4. 🎉 Merged PR [#4](https://github.com/TechDufus/omp-cloud/pull/4) in [TechDufus/omp-cloud](https://github.com/TechDufus/omp-cloud)
-5. 💪 Opened PR [#4](https://github.com/TechDufus/omp-cloud/pull/4) in [TechDufus/omp-cloud](https://github.com/TechDufus/omp-cloud)
+1. 💪 Opened PR [#33](https://github.com/stencil-hq/tern/pull/33) in [stencil-hq/tern](https://github.com/stencil-hq/tern)
+2. 💪 Opened PR [#172](https://github.com/TechDufus/dotfiles/pull/172) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
+3. 💪 Opened PR [#171](https://github.com/TechDufus/dotfiles/pull/171) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
+4. 🎉 Merged PR [#6](https://github.com/TechDufus/omp-cloud/pull/6) in [TechDufus/omp-cloud](https://github.com/TechDufus/omp-cloud)
+5. 💪 Opened PR [#6](https://github.com/TechDufus/omp-cloud/pull/6) in [TechDufus/omp-cloud](https://github.com/TechDufus/omp-cloud)
 6. 💪 Opened PR [#169](https://github.com/TechDufus/dotfiles/pull/169) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
 7. 🎉 Merged PR [#168](https://github.com/TechDufus/dotfiles/pull/168) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
 8. 💪 Opened PR [#168](https://github.com/TechDufus/dotfiles/pull/168) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
