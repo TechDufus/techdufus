@@ -54,7 +54,7 @@
 7. 💪 Opened PR [#171](https://github.com/TechDufus/dotfiles/pull/171) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
 8. 🎉 Merged PR [#6](https://github.com/TechDufus/omp-cloud/pull/6) in [TechDufus/omp-cloud](https://github.com/TechDufus/omp-cloud)
 9. 💪 Opened PR [#6](https://github.com/TechDufus/omp-cloud/pull/6) in [TechDufus/omp-cloud](https://github.com/TechDufus/omp-cloud)
-10. ❌ Closed PR [#167](https://github.com/TechDufus/dotfiles/pull/167) in [TechDufus/dotfiles](https://github.com/TechDufus/dotfiles)
+10. 💪 Opened PR [#59](https://github.com/TechDufus/dash/pull/59) in [TechDufus/dash](https://github.com/TechDufus/dash)
 <!--END_SECTION:activity-->
   </p>
 </details>
