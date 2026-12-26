@@ -64,6 +64,7 @@
     <p>
 
  <!-- BLOG-POST-LIST:START -->
+- [I Got Tired of Being a Meat Proxy](https://techdufus.com/blog/i-got-tired-of-being-a-meat-proxy/)
 - [I Rebuilt My Dotfiles for the Agent That Writes Them](https://techdufus.com/blog/i-rebuilt-my-dotfiles-for-the-agent-that-writes-them/)
 - [I Rebuilt My Homelab for an AI Operator](https://techdufus.com/blog/i-rebuilt-my-homelab-for-an-ai-operator/)
 - [From Hardware RAID to ZFS on My R720xd](https://techdufus.com/blog/from-hardware-raid-to-zfs/)
@@ -78,7 +79,6 @@
 - [Working with Private Container Registries: Nexus and Kubernetes](https://techdufus.com/blog/working-with-private-container-registries-nexus-and-kubernetes/)
 - [I Make Excuses - Eating Well](https://techdufus.com/blog/i-make-excuses/)
 - [Introduction to GoLang Structs](https://techdufus.com/blog/introduction-to-go-structs/)
-- [What is GoLang?](https://techdufus.com/blog/what-is-golang/)
 <!-- BLOG-POST-LIST:END -->
   </p>
 </details>
