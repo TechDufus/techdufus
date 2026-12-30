@@ -45,16 +45,16 @@
     <p>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#124](https://github.com/TechDufus/omp-mesh/pull/124) in [TechDufus/omp-mesh](https://github.com/TechDufus/omp-mesh)
-2. 💪 Opened PR [#124](https://github.com/TechDufus/omp-mesh/pull/124) in [TechDufus/omp-mesh](https://github.com/TechDufus/omp-mesh)
-3. 🚀 Published release [v0.5.1](https://github.com/TechDufus/omp-mesh/releases/tag/v0.5.1) in [TechDufus/omp-mesh](https://github.com/TechDufus/omp-mesh)
-4. 🎉 Merged PR [#123](https://github.com/TechDufus/omp-mesh/pull/123) in [TechDufus/omp-mesh](https://github.com/TechDufus/omp-mesh)
-5. 💪 Opened PR [#123](https://github.com/TechDufus/omp-mesh/pull/123) in [TechDufus/omp-mesh](https://github.com/TechDufus/omp-mesh)
-6. 🔒 Closed issue [#107](https://github.com/TechDufus/omp-mesh/issues/107) in [TechDufus/omp-mesh](https://github.com/TechDufus/omp-mesh)
-7. 🎉 Merged PR [#122](https://github.com/TechDufus/omp-mesh/pull/122) in [TechDufus/omp-mesh](https://github.com/TechDufus/omp-mesh)
-8. 💪 Opened PR [#122](https://github.com/TechDufus/omp-mesh/pull/122) in [TechDufus/omp-mesh](https://github.com/TechDufus/omp-mesh)
-9. 🎉 Merged PR [#121](https://github.com/TechDufus/omp-mesh/pull/121) in [TechDufus/omp-mesh](https://github.com/TechDufus/omp-mesh)
-10. 🔒 Closed issue [#104](https://github.com/TechDufus/omp-mesh/issues/104) in [TechDufus/omp-mesh](https://github.com/TechDufus/omp-mesh)
+1. 🗣 Commented on [#125](https://github.com/TechDufus/omp-mesh/issues/125#issuecomment-8175450406) in [TechDufus/omp-mesh](https://github.com/TechDufus/omp-mesh)
+2. 🗣 Commented on [#125](https://github.com/TechDufus/omp-mesh/issues/125#issuecomment-8175446497) in [TechDufus/omp-mesh](https://github.com/TechDufus/omp-mesh)
+3. ℹ️ Labeled issue [#126](https://github.com/TechDufus/omp-mesh/issues/126) in [TechDufus/omp-mesh](https://github.com/TechDufus/omp-mesh)
+4. ❗ Opened issue [#126](https://github.com/TechDufus/omp-mesh/issues/126) in [TechDufus/omp-mesh](https://github.com/TechDufus/omp-mesh)
+5. 🗣 Commented on [#125](https://github.com/TechDufus/omp-mesh/issues/125#issuecomment-8174965230) in [TechDufus/omp-mesh](https://github.com/TechDufus/omp-mesh)
+6. 🎉 Merged PR [#124](https://github.com/TechDufus/omp-mesh/pull/124) in [TechDufus/omp-mesh](https://github.com/TechDufus/omp-mesh)
+7. 💪 Opened PR [#124](https://github.com/TechDufus/omp-mesh/pull/124) in [TechDufus/omp-mesh](https://github.com/TechDufus/omp-mesh)
+8. 🚀 Published release [v0.5.1](https://github.com/TechDufus/omp-mesh/releases/tag/v0.5.1) in [TechDufus/omp-mesh](https://github.com/TechDufus/omp-mesh)
+9. 🎉 Merged PR [#123](https://github.com/TechDufus/omp-mesh/pull/123) in [TechDufus/omp-mesh](https://github.com/TechDufus/omp-mesh)
+10. 💪 Opened PR [#123](https://github.com/TechDufus/omp-mesh/pull/123) in [TechDufus/omp-mesh](https://github.com/TechDufus/omp-mesh)
 <!--END_SECTION:activity-->
   </p>
 </details>
